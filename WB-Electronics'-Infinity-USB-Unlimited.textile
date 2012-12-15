@@ -1,0 +1,37 @@
+h1. WB Electronics' Infinity USB Unlimited
+
+There is a native openct driver - under development - and there is a driver for the linux kernel
+that can be combined with the OpenCT "phoenix" driver.
+
+h2. Linux Kernel driver
+
+A driver for the linux kernel is available at "http://eczema.ecze.com/iuu_phoenix.html":http://eczema.ecze.com/iuu_phoenix.html
+This driver has been tested and reported as working fine. Compile the kernel module
+and install it and then use 
+<pre><code>insmod iuu_phoenix.ko cdmode=1
+</code></pre>
+
+to load the module. Now you have an extra serial port and can use OpenCT phoenix driver
+with this serial port. Edit openct.conf and add this section:
+<pre><code>reader iuu {
+        driver = phoenix;
+        device = serial:/dev/ttyUSB0;
+};
+</code></pre>
+
+and restart openct with
+<pre><code>/etc/init.d/openct restart
+</code></pre>
+
+and you are all set.
+
+
+h2. Native OpenCT driver
+
+The native openct driver "wbeiuu" is under development and not working so far :-(
+
+h2. Test Results
+
+Alain Degreffe reported the kernel driver plus openct working fine. (OpenCT 0.6.11) 2007-08-08
+
+

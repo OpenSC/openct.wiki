@@ -1,0 +1,14 @@
+h1. Smartmouse / Phoenix
+
+OpenCT > 0.6.6 supports Smartmouse / Phoenix drivers. To be tested.
+The code was originaly published at "http://ngyn.kicks-ass.org/index.php?phoenix-openct":http://ngyn.kicks-ass.org/index.php?phoenix-openct
+and the new code was available via sourceforge at "https://sourceforge.net/projects/openct-phoenix/.":https://sourceforge.net/projects/openct-phoenix/.
+
+The driver was written by Antoine Nguyen and it is based on the "SCTK project":http://freshmeat.net/projects/sctk/
+from Alexandre Becoulet, many thanks to him.
+
+This work was made for EDF, a french enterprise from the public sector. Many thanks to them for allowing me to publish this code!
+
+h2. Test Results
+
+Waiting for a new release of OpenCT with this new driver.

@@ -1,0 +1,13 @@
+h1. PertoSmart - AC 1030 (USB and serial)
+
+This driver will show up in the next OpenCT release.
+
+The pertosmart1030 supports these readers:
+ * Perto Smart USB and Serial smart card readers based on ACS AC-1030 chipset.
+ * ACS ACR30 USB and Serial smart card readers.
+
+
+h2. Test results
+
+ * Perto Smart USB and Serial smart card readers on Fedora Core - kernel 2.6.9-1.667 seems to work fine for T=1 protocol. T=0 protocol fails for APDUs bigger than 122 bytes.
+

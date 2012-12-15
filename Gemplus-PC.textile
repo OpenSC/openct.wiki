@@ -1,0 +1,11 @@
+h1. Gemplus PC
+
+The gempc driver might support Gemplus GemPC devices, but it is marked work in progeess, and the original author has stopped working on it.
+
+h2. Test results
+
+If you have tested one of these readers, please add a report here.
+
+h2. Alternative
+
+GemPC usb readers should work with the generic [[USB CCID|USB-CCID-Readers]] driver.

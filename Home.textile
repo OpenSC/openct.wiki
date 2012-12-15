@@ -1,0 +1,75 @@
+h2. Welcome to OpenCT
+
+OpenCT implements drivers for several smart card readers. It comes as driver in
+ifdhandler format for PC/SC-Lite, as CT-API driver, or as a small and lean middleware,
+so applications can use it with minimal overhead. OpenCT also has a primitive mechanism
+to export smart card readers to remote machines via tcp/ip.
+
+See our OverView page for more details.
+
+OpenCT was written by an international team and is licensed as "Open Source":http://www.opensource.org software
+under the "LGPL license":http://www.opensource.org/licenses/lgpl-license.php.
+For a list of all authors and contributers as well as detailed license information see AuthorsAndCredits.
+
+h2. Linux Note
+
+We found a number of problems with linux kernel, udev, and distribution setup. We document our findings
+and how to solve them in OperatingSystems and QuickStart.
+
+h2. Readers
+
+All recent usb readers most likely implement the CCID specification and thus the generic [[USB CCID|USB-CCID-Readers]] driver should work.
+Below the full list of all smart card readers supported.
+
+Note: you need support for the smart card reader in OpenCT, and you still need some application that supports your specific
+smart card (for example "OpenSC":http://www.opensc-project.org/opensc/). Usb crypto tokens combine those two features, still you need
+support at both levels.
+
+Tested:
+ * generic [[USB CCID|USB-CCID-Readers]] driver
+ * [[Towitoko readers and compatibles|Towitoko-Chipdriver]]
+ * [[Schlumberger/Axalto e-gate tokens|Schlumberger-Axalto-e-gate-tokens]]
+ * [[Aladdin eToken PRO|Aladdin-eToken-PRO]]
+ * [[Rainbow iKey 3000|Rainbow-iKey-3000]]
+ * [[PertoSmart USB and Serial (ACS AC-1030)|PertoSmart-AC-1030-(USB-and-serial)]]
+ * [[PertoSmart EMV and ACS ACR38U|PertoSmart-EMV,-ACS-ACR38U-and-others]]
+ * [[Smartmouse/Phoenix driver|Smartmouse-Phoenix]]
+ * [[WB Electronics' Infinity USB Unlimited|WB-Electronics'-Infinity-USB-Unlimited]]
+ * [[Feitian ePass3000|Feitian-ePass3000]]
+
+Not well tested:
+ * [[OMNIKEY CardMan|Omnikey-Cardman]]
+ * [[Eutron "CryptoIdentity" ITSEC-I/P|Eutron-CryptoIdentity-ITSEC-P]]
+ * [[Gemplus Readers|Gemplus-PC]]
+ * [[Rainbow iKey 2032|Rainbow-iKey-2032]]
+ * [[Kobil Kaan Professional and Telesec B1|Kobil-Kaan-Professional-and-Telesec-B1]]
+ * [[Cherry Smartboard|Cherry-Smartboard]]
+
+h2. Starting Points
+
+ * OverView -- A short introduction how applications use OpenCT.
+ * OperatingSystems -- What your operating system needs to have for OpenCT to work.
+ * "Download":http://www.opensc-project.org/files/openct/ the latest OpenCT release.
+ * QuickStart -- How to install OpenCT and configure it.
+ * SecureSetup -- How to tighten your OpenCT setup for security.
+ * FilesTools -- Files and tools in OpenCT.
+ * TroubleShooting -- How to debug OpenCT if it doesn't seem to work.
+ * RemoteAccess -- How to setup OpenCT for remote access.
+ * MailingLists -- How to contact us.
+ * ResourcesLinks -- Standards, Documents, etc.
+ * DevelopmentPolicy -- the how and why of OpenCT development.
+ * WritingDrivers -- A short tutorial on how to write a simple driver for OpenCT
+
+Also see our API documentation for writing new drivers in the source code (doc/api/ directory)
+and soon available at "http://www.opensc-project.org/doc/openct/api/":http://www.opensc-project.org/doc/openct/api/
+
+h2. Unsupported?
+
+If your smart card reader isn't listed above, here is a list of websites
+with drivers for PC/SC-Lite. Maybe one of them has support for your reader:
+ * "http://www.linuxnet.com/sourcedrivers.html":http://www.linuxnet.com/sourcedrivers.html Collection of source drivers for PC/SC-Lite
+ * "http://pcsclite.alioth.debian.org/ccid.html":http://pcsclite.alioth.debian.org/ccid.html CCID driver for PC/SC-Lite
+
+Or if you feel like writing a new driver, it might help to capture a log file
+of the windows driver (usb only). See:
+ * "http://benoit.papillault.free.fr/usbsnoop/":http://benoit.papillault.free.fr/usbsnoop/ USB sniffer for Windows 98, 98SE, 2000 and Windows XP
