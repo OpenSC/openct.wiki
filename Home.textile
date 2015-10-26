@@ -40,7 +40,7 @@ h2. Starting Points
 
  * OverView -- A short introduction how applications use OpenCT.
  * OperatingSystems -- What your operating system needs to have for OpenCT to work.
- * "Download":http://www.opensc-project.org/files/openct/ the latest OpenCT release.
+ * "Download":http://sourceforge.net/projects/opensc/files/openct/ the latest OpenCT release.
  * QuickStart -- How to install OpenCT and configure it.
  * SecureSetup -- How to tighten your OpenCT setup for security.
  * FilesTools -- Files and tools in OpenCT.
