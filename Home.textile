@@ -38,18 +38,18 @@ Not well tested:
 
 h2. Starting Points
 
- * OverView -- A short introduction how applications use OpenCT.
- * OperatingSystems -- What your operating system needs to have for OpenCT to work.
+ * [[OverView]] -- A short introduction how applications use OpenCT.
+ * [[Operating Systems: General Notes]] -- What your operating system needs to have for OpenCT to work.
  * "Download":http://sourceforge.net/projects/opensc/files/openct/ the latest OpenCT release.
- * QuickStart -- How to install OpenCT and configure it.
- * SecureSetup -- How to tighten your OpenCT setup for security.
- * FilesTools -- Files and tools in OpenCT.
- * TroubleShooting -- How to debug OpenCT if it doesn't seem to work.
- * RemoteAccess -- How to setup OpenCT for remote access.
- * MailingLists -- How to contact us.
- * ResourcesLinks -- Standards, Documents, etc.
- * DevelopmentPolicy -- the how and why of OpenCT development.
- * WritingDrivers -- A short tutorial on how to write a simple driver for OpenCT
+ * [[A quick installation guide to openct]]
+ * [[Secure Setup]] -- How to tighten your OpenCT setup for security.
+ * [[Files and Tools in OpenCT]]
+ * [[Troubleshooting and debugging]] -- How to debug OpenCT if it doesn't seem to work.
+ * [[Remote Access to smart card readers]]
+ * [[Mailing Lists]] -- How to contact us.
+ * [[Resources, Links]] -- Standards, Documents, etc.
+ * [[Development Policy]] -- the how and why of OpenCT development.
+ * [[Writing a simple card reader driver for OpenCT]] -- A short tutorial on how to write a simple driver for OpenCT
 
 Also see our API documentation for writing new drivers in the source code (doc/api/ directory) and soon available at "http://www.opensc-project.org/doc/openct/api/":http://www.opensc-project.org/doc/openct/api/
 
