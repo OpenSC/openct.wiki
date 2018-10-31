@@ -8,7 +8,7 @@ OpenCT was written by an international team and is licensed as "Open Source":htt
 
 h2. Linux Note
 
-We found a number of problems with linux kernel, udev, and distribution setup. We document our findings and how to solve them in OperatingSystems and QuickStart.
+We found a number of problems with linux kernel, udev, and distribution setup. We document our findings and how to solve them in [[OperatingSystems|Operating-Systems:-General-Notes]] and [[QuickStart|A-quick-installation-guide-to-openct]].
 
 h2. Readers
 
