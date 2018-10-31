@@ -1,8 +1,7 @@
 h1. Aladdin eToken PRO
 
 OpenCT supports Aladdin eToken PRO tokens fine. They have been tested with OpenSC under Linux and work perfectly.
-Note however that on application layer the Aladdin software is using a different storage format than OpenSC. See
-"the OpenSC wiki":http://www.opensc-project.org/opensc/wiki/AladdinEtokenPro for details.
+Note however that on application layer the Aladdin software is using a different storage format than OpenSC. See the "OpenSC wiki":http://www.opensc-project.org/OpenSC/wiki/Aladdin-eToken-PRO for details.
 
 Aladdin sponsored an OpenSC/OpenCT talk/workshop at the Chaos Communication Congress with some tokens. Thanks a lot!
 
