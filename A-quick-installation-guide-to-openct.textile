@@ -1,6 +1,6 @@
 h1. A quick installation guide to openct
 
-Please read OperatingSystems page first for the general concept and problems and then come back here for step by step instructions. Thanks.
+Please read [[OperatingSystems|Operating Systems: General Notes]] page first for the general concept and problems and then come back here for step by step instructions. Thanks.
 
 To install openct, please do as user,
 <pre><code>$ wget https://github.com/OpenSC/openct/archive/openct-0.6.20.tar.gz
