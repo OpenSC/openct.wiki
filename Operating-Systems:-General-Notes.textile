@@ -1,10 +1,6 @@
 h1. Operating Systems: General Notes
 
-Serial readers should work fine on all operating systems. USB needs hotplug support, so that you can plugin
-some new USB device, and if it is a smart card reader, OpenCT needs to be notified. Unfortunatly hotplug on
-Linux is currently moving from hotplug to udev or hald, so we document all three systems. FreeBSD has
-devd and no idea about all other systems. Readers in PCMCIA and PC-Card format are experimental
-and only supported under Linux so far, tested only with the udev setup (but adapting the setup should be easy).
+Serial readers should work fine on all operating systems. USB needs hotplug support, so that you can plugin some new USB device, and if it is a smart card reader, OpenCT needs to be notified. Unfortunatly hotplug on Linux is currently moving from hotplug to udev or hald, so we document all three systems. FreeBSD has devd and no idea about all other systems. Readers in PCMCIA and PC-Card format are experimental and only supported under Linux so far, tested only with the udev setup (but adapting the setup should be easy).
 
 h2. Linux
 
@@ -35,8 +31,7 @@ If required, there are three possible types of policies for direct access to dev
  * Use standard UNIX UID/GID permissions by editing of etc/openct.fdi.
  * Use UNIX ACL for grating access. Latest hal and openct snapshots support smart-card-reader PolicyKit policy. With such version of hal, direct access is permitted for local users with active terminal.
 
-OpenCT allows those to access smart card via the daemon, that can access the openct socket directory,
-usualy /var/run/openct. So you can limit access to that directory to a group or a single user if you want.
+OpenCT allows those to access smart card via the daemon, that can access the openct socket directory, usualy /var/run/openct. So you can limit access to that directory to a group or a single user if you want.
 Several distributions do this by default and limit access to the "scard" group.
 
 h4. Incompatibilities
@@ -73,8 +68,7 @@ In order to setup configuration:
 
 h3. udev Setup
 
-Serial support needs nothing special (only the serial driver for your
-serial device), but USB support on Linux has a few requirements:
+Serial support needs nothing special (only the serial driver for your serial device), but USB support on Linux has a few requirements:
  * libusb needed during compilation and runtime.
  * CONFIG_HOTPLUG so the kernel can let us know if you plug in a reader or token.
  * udev needs to be installed. This comes with your distribution, and you are advised
@@ -213,12 +207,9 @@ cd /usr/ports/security/opensc
 make install clean
 </code></pre> 
 
-Erase and key generation works so far, but OpenSSL does not: the OpenSSL shell 
-exits after the engine load command for some unknown reason. Note you need to specify
-the engine shared object file as *.so.0.0 (on Linux it is simply *.so).
+Erase and key generation works so far, but OpenSSL does not: the OpenSSL shell exits after the engine load command for some unknown reason. Note you need to specify the engine shared object file as *.so.0.0 (on Linux it is simply *.so).
 
-Also OpenBSD has a hotplugd, but so far it does not support USB devices. So you need to
-run 
+Also OpenBSD has a hotplugd, but so far it does not support USB devices. So you need to run 
 <pre><code>openct-control shutdown
 openct-control init
 </code></pre>
@@ -226,13 +217,11 @@ every time you add or remove a USB crypto token.
 
 Now OpenBSD Current (2005-07-20) passes all OpenSC regression tests with an Aladdin eToken PRO.
 
-Other tokens however did not work, these problems need to be investigated, as well as how to
-get it to work without UGEN_DEBUG.
+Other tokens however did not work, these problems need to be investigated, as well as how to get it to work without UGEN_DEBUG.
 
 h2. other BSD
 
-OpenCT should work, but this wasn't tested for sometime. Latest OpenCT seems to not find libusb,
-we are working on it.
+OpenCT should work, but this wasn't tested for sometime. Latest OpenCT seems to not find libusb, we are working on it.
 
 h2. Solaris
 
