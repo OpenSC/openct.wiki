@@ -4,18 +4,14 @@ h2. Standard Documents
 
 Smart cards are defined in ISO 7816 standards. You need to buy those from ISO, but "some pages":http://www.ttfn.net/techno/smartcards/standards.html have overviews on what is in those standards.
 
-"PC/SC Workgroup":http://www.pcscworkgroup.com/ defines the PC/SC standard that is used on windows, but thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD. You can "download":https://www.pcscworkgroup.com/specifications/download/ all parts of the specification.
+"PC/SC Workgroup":http://www.pcscworkgroup.com/ defines the PC/SC standard that is used on Windows, but thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD. You can "download":https://www.pcscworkgroup.com/specifications/download/ all parts of the specification.
 
 The Multi-functional Card Terminal specification suite includes CT-API and its co-specification CT-BCS. The whole suite is available for "download in German":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
 
 h2. Software
 
-The "M.U.S.C.L.E.":http://www.linuxnet.com/ project offers
-the open source software PC/SC-Lite and links to many drivers
-in ifdhandler format, and also to some applications.
+The "M.U.S.C.L.E.":http://www.linuxnet.com/ project offers the open source software PC/SC-Lite and links to many drivers in ifdhandler format, and also to some applications.
 
-Some drivers in CT-API format are available for download at
-"Gregor's CT-API-Page":http://www.panstruga.de/ct-api/.
+Some drivers in CT-API format are available for download at "Gregor's CT-API-Page":http://www.panstruga.de/ct-api/.
 
-"OpenSC":http://www.opensc-project.org/opensc/ is a software to use cryptographic
-smart cards on Linux, Windows and Mac OS X. Developed by the same team as OpenCT.
+"OpenSC":https://github.com/OpenSC/OpenSC/ is a software to use cryptographic smart cards on Linux, Windows and Mac OS X. Developed by the same team as OpenCT.
