@@ -4,10 +4,9 @@ h2. Standard Documents
 
 Smart cards are defined in ISO 7816 standards. You need to buy those from ISO, but "some pages":http://www.ttfn.net/techno/smartcards/standards.html have overviews on what is in those standards.
 
-"PC/SC Workgroup":http://www.pcscworkgroup.com/ defines the PC/SC standard that is used on windows, but
-thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD. You can "download":https://www.pcscworkgroup.com/specifications/download/ all parts of the specification.
+"PC/SC Workgroup":http://www.pcscworkgroup.com/ defines the PC/SC standard that is used on windows, but thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD. You can "download":https://www.pcscworkgroup.com/specifications/download/ all parts of the specification.
 
-The Multi-functional Card Terminal specification suite includes CT-API and it's co-specification CT-BCS. The whole suite is available for "download in German":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
+The Multi-functional Card Terminal specification suite includes CT-API and its co-specification CT-BCS. The whole suite is available for "download in German":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
 
 h2. Software
 
