@@ -9,7 +9,7 @@ have overviews on what is in those standards.
 "PC/SC Workgroup":http://www.pcscworkgroup.com/
 defines the PC/SC standard that is used on windows, but
 thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD. 
-You can "download":http://www.pcscworkgroup.com/specifications/overview.php
+You can "download":https://www.pcscworkgroup.com/specifications/download/
 all parts of the specification.
 
 The Multifunctioanal Card Terminal specification suite includes CT-API and
