@@ -15,7 +15,7 @@ all parts of the specification.
 The Multifunctioanal Card Terminal specification suite includes CT-API and
 it's co-specification CT-BCS. The whole suite is available for download
 in "english":http://www.teletrust.de/publikat.asp?id=41220&Sprache=E_&HomePG=0
-and "german":http://www.teletrust.de/publikat.asp?ID=41220,0&HomePG=0&sw=1&Sprache=D_.
+and "german":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
 
 h2. Software
 
