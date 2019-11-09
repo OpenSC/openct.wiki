@@ -12,10 +12,9 @@ thanks to PC/SC-Lite software also on Linux, Mac OS X and BSD.
 You can "download":https://www.pcscworkgroup.com/specifications/download/
 all parts of the specification.
 
-The Multifunctioanal Card Terminal specification suite includes CT-API and
-it's co-specification CT-BCS. The whole suite is available for download
-in "english":http://www.teletrust.de/publikat.asp?id=41220&Sprache=E_&HomePG=0
-and "german":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
+The Multi-functional Card Terminal specification suite includes CT-API and
+it's co-specification CT-BCS. The whole suite is available for
+"download in German":https://www.teletrust.de/publikationen/spezifikationen/mkt/ .
 
 h2. Software
 
