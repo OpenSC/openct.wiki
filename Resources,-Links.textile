@@ -10,7 +10,7 @@ The Multi-functional Card Terminal specification suite includes CT-API and its c
 
 h2. Software
 
-The "M.U.S.C.L.E.":http://www.linuxnet.com/ project offers the open source software PC/SC-Lite and links to many drivers in ifdhandler format, and also to some applications.
+The "M.U.S.C.L.E.":https://muscle.apdu.fr/musclecard.com/index.html project offers the open source software PC/SC-Lite and links to many drivers in _ifdhandler_ format, and also to some applications.
 
 Some drivers in CT-API format are available for download at "Gregor's CT-API-Page":http://www.panstruga.de/ct-api/.
 
