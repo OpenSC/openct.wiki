@@ -28,7 +28,7 @@ h4. Direct access to device nodes
 
 If required, there are three possible types of policies for direct access to device nodes:
  * Only root can access.
- * Use standard UNIX UID/GID permissions by editing of etc/openct.fdi.
+ * Use standard UNIX UID/GID permissions by editing of /etc/openct.fdi.
  * Use UNIX ACL for grating access. Latest hal and openct snapshots support smart-card-reader PolicyKit policy. With such version of hal, direct access is permitted for local users with active terminal.
 
 OpenCT allows those to access smart card via the daemon, that can access the openct socket directory, usualy /var/run/openct. So you can limit access to that directory to a group or a single user if you want.
